@@ -1,1 +1,1 @@
-드립 임시 저장소
+[드립 임시 저장소](https://github.com/royal-blood/happy-6house/wiki/%EB%93%9C%EB%A6%BD-%EC%9E%84%EC%8B%9C-%EC%A0%80%EC%9E%A5%EC%86%8C)
